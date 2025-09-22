@@ -3,9 +3,7 @@
 > B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes
 > C. Liste des contraintes (techniques, financières, technologiques, utilisateurs, …)
 
-# 2. Projet
-
-## A. Objectif et description du projet
+# A. Objectif et description du projet
 
 Notre projet sera un robot qui devra être en mesure de participer à une compétition de robotique. Il sera donc conçu en prenant en compte les contraintes techniques, obligations et interdictions imposées par les organisateurs du concours.
 
@@ -13,8 +11,8 @@ La compétition de cette année consistera à ce que les robots participants doi
 
 Notre robot devra donc être capable de se déplacer sur un plateau imposé par le concours de façon autonome (bien que certaines aides comme des balises peuvent être utilisées), récupérer des petits objets pour ensuite aller les placer dans un endroit défini de façon systématique.
 
-## B. Valeur ajoutée du projet par rapport aux solutions existantes
+# B. Valeur ajoutée du projet par rapport aux solutions existantes
 
 Ce robot n’a pas vocation à répondre à un besoin concret, donc finalement ne rajoute pas vraiment de valeur par rapport à d'autres produits et alternatives sur un marché quelconque existant, mais sera plutôt conçu dans une optique ludique (concours), et finalement dans une démarche d’apprentissage.
 
-## C. Liste des contraintes techniques
+# C. Liste des contraintes techniques

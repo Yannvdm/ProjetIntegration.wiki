@@ -21,11 +21,9 @@
 > Pendant le sprint planning meeting :
 > *** Estimation de la complexité de la US (en points, voire en heures)
 
-# 3. Backlog
-
 L'outil dont nous nous servirons pour la gestion du backlog est GitHub Project, comme suggéré. Notre instance est disponible à l'adresse suivante : [ProjetIntegration · GitHub](https://github.com/users/Yannvdm/projects/1)
 
-## A. Liste et description des différents types d'utilisateurs
+# A. Liste et description des différents types d'utilisateurs
 
 **Membre de l'équipe participante**
 
@@ -43,12 +41,10 @@ Lors d'un match, il est imposé que l'arbitre puisse facilement actionner le bou
 
 **Membre du jury**
 
-## B. Liste des EPICs
+# B. Liste des EPICs
 
 1. Base roulante
 
 2. …
 
-## C. Priorisation des User Stories
-
-
+# C. Priorisation des User Stories

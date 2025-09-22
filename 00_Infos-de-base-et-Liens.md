@@ -24,5 +24,3 @@
 **Lien vers le gestionnaire de tâches :** [ProjetIntegration · GitHub](https://github.com/users/Yannvdm/projects/1)
 
 **Lien vers le getionnaire de temps :**
-
-
