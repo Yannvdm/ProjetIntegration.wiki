@@ -21,4 +21,34 @@
 > Pendant le sprint planning meeting :
 > *** Estimation de la complexité de la US (en points, voire en heures)
 
+# 3. Backlog
+
+L'outil dont nous nous servirons pour la gestion du backlog est GitHub Project, comme suggéré. Notre instance est disponible à l'adresse suivante : [ProjetIntegration · GitHub](https://github.com/users/Yannvdm/projects/1)
+
+## A. Liste et description des différents types d'utilisateurs
+
+**Membre de l'équipe participante**
+
+Le type d'utilisateur principal du robot sera finalement nous-même car ce sera à deux de nos membres d'assurer le fonctionnement du robot lorsqu'il participera à un match.
+
+Pour rappel, l'une des conditions principales de participation à ce concours est l'autonomie du robot. Tout ce que l'un de nos membres pourra faire de la machine et la démarrer en tirant un cordon de dámarrage. Une fois le robot actionné, il ne sera possible pour nos membres que d'appuyer sur le bouton d'arrêt d'urgence du robot pour désactiver ses systèmes.
+
+Une autre chose que l'on doit être en mesure de faire relativement facilement est changer la source d'énergie du robot. Effectivement, le concours impose que ce robot soit en mesure d'avoir suffisammement d'autonomie que pour enchaîner trois matchs d'affilé, et ses organisateurs nous ont donc vivement recommandé de prévoir une seconde source d'énergie en cas de besoin.
+
+**Jury d'homologation**
+
+**Arbitre du match**
+
+Lors d'un match, il est imposé que l'arbitre puisse facilement actionner le bouton d'arrêt d'urgence de l'appareil pour mettre fin à sa participation en cas de problème.
+
+**Membre du jury**
+
+## B. Liste des EPICs
+
+1. Base roulante
+
+2. …
+
+## C. Priorisation des User Stories
+
 
