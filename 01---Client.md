@@ -6,7 +6,7 @@
 
 ## A. Description du client
 
-Notre client sera M. Xavier Dubruille, qui jouera le rôle du client. Notre projet d'intégration sortira des sentiers battus en se soumettant au cahier des charges imposé par un concours de robotique suggéré par M. Dubruille, qui a donc accepté de se prêter au jeu de rôle de client afin de nous aiguiller au mieux possible lors de la réalisation du projet.
+Notre client sera M. Xavier Dubruille, qui en jouera le rôle (il s'agit en réalité d'un de nos professeurs à l'EPHEC qui sera également notre encadrant). Notre projet d'intégration sortira des sentiers battus en se soumettant au cahier des charges imposé par un concours de robotique suggéré par M. Dubruille, qui a donc accepté de se prêter au jeu de rôle de client afin de nous aiguiller au mieux possible lors de la réalisation du projet.
 
 ## B. Description des utilisateurs cibles
 
