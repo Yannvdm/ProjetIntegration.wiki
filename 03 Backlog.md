@@ -43,8 +43,14 @@ Lors d'un match, il est imposé que l'arbitre puisse facilement actionner le bou
 
 # B. Liste des EPICs
 
-1. Base roulante
+- Epic 1 : Hardware et capteurs → Va regrouper toutes les fonctionnalités relatives au design (esthétique ou fonctionnel) du robot ;
 
-2. …
+- Epic 2 : Perception & Analyse  → Toutes les fonctionnalités qui permettent au robot de visualiser et percevoir son environnement ;
+
+- Epic 3 : Comportement du Robot → Pour toutes les fonctionnalités relatives à l'algorithmie du robot, soit son intelligence, sa prise de décision et d'action ;
+
+- Epic 4 : Communication & Interface → Concernera toute fonctionnalité qui interviendra dans la communication entre le robot et tout potentiel contrôleur externe à celui-ci (ex. Un ordinateur externe qui fait le traitement d'images pour le robot) ;
+
+- Epic 5 : Déploiement & Hébergement → Relatif à tout ce qui permettra d'accéder à l'information diffusée par le robot, pour éventuellement visualiser son comportement.
 
 # C. Priorisation des User Stories

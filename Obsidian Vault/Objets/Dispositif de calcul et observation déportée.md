@@ -1,0 +1,9 @@
+- pas monter au-delà d’un plan horizontal situé à 1,6 m au-dessus de la surface supérieure de la plateforme ;
+- ne devra pas descendre en dessous de la surface inférieure de la plateforme, soit 22 mm ;
+- Sur les côtés, seul un déport de 100 mm à l’arrière de la plateforme est autorisé, soit une surface de 450 mm par 320 mm ;
+- masse devra être inférieure à 5 kg.
+- Doit avoir un système de fixation :
+	- Au moins une tige filetée de 8 mm de diamètre et un écrou papillon doivent être utilisés pour sécuriser le dispositif ;
+	- Tous les éléments compris dans le dispositif de calcul doivent être correctement fixés ensemble
+- Peut être lié en filaire aux [[Balises]] fixes
+- Peuvent être liées au [[Robot principal]] pendant le temps de préparation

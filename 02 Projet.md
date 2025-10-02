@@ -16,3 +16,5 @@ Notre robot devra donc être capable de se déplacer sur un plateau imposé par 
 Ce robot n’a pas vocation à répondre à un besoin concret, donc finalement ne rajoute pas vraiment de valeur par rapport à d'autres produits et alternatives sur un marché quelconque existant, mais sera plutôt conçu dans une optique ludique (concours), et finalement dans une démarche d’apprentissage.
 
 # C. Liste des contraintes techniques
+
+La tension interne du robot ne peut pas dépasser les 48 Volts en courant continu ou courant alternatif (en crête).

@@ -1,0 +1,3 @@
+- Facilement accessible
+- Longueur d'au moins 500mm
+- Pas attaché à l'élément après départ

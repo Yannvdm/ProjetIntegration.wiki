@@ -1,0 +1,10 @@
+- Au moins au format A1 (594 x 841 mm)
+- Doit avoir une version en anglais pour la finale
+- Doit avoir des diagrammes et images pour expliquer les concepts
+- Taille PDF de max 25Mo
+- compréhensible par un auditoire non technique.
+- Doit comprendre :
+    - nom équipe
+    - nom complet des membres de l’équipe
+    - nationalité de l’équipe
+    - drapeau du pays de l’équipe

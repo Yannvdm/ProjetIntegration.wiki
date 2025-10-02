@@ -1,0 +1,1 @@
+- Ne doit pas être dangereux pour l'œil humain
