@@ -1,5 +1,5 @@
 > Pour CHAQUE sprint,
-> Chacun des aspects ci-dessous doivebt être traités,
+> Chacun des aspects ci-dessous doivent être traités,
 > en indiquant le NOM de l'étudiant RESPONSABLE qui prend les notes et écrit le rapport.
 > ainsi que les rôles joués pas chacun (Scrum master, Product Owner, …)
 > en indiquant bien la date, l'heure et les personnes présentes, la durée
@@ -34,4 +34,26 @@
 > ***** de ce que vous pouriez faire pour améliorer votre productivité ?
 > (Le fichier résumé des activités fourni, qui permet de bien comprendre l'état du projet et l'apport de chacun, à remplir par chacun  avant les sprint retrospectives.)
 
+Pour ce sprint 1, les us choisient étaient les us :
+
+    - Déplacement
+
+    - Détection d'obstacles
+
+    - Communication avec le Pico
+
+    - Hebergement de l'interface
+
+Nous avions aussi la tache technique : Installation du capteur à ultrasons
+
+Total de points : 23
+
+Nous avons principalement communiquer avec Discord et lors de réunions aux logettes d'électroniques. Les réunions sont fixées a l'avance, et les personnes présentes dépendent des disponnibilités mais nous essayons de tous être la a chaque réunion.
+
+Lors de la réuinon, nous disons chacun ce que nous avons fait, chacun explique sa vision des choses et donne son avis sur ce qu'il reste a faire, nous travaillons sur certains aspects plus physique du robots ensemble, puis nous nous repartissons les taches pour le prochain meeting.
+
+Le sprint c'est bien passé dans sa globalité. Au début nous avons eu du mal a nous lancer et a comprendre la méthodologie de travail mais nous avons trouver un bon equilibre dans l'équipe et nous sommes plus efficaces aujourd'hui. Le premier sprint nous a permis de nous rendre compte de nos capacités pour les sprints suivants et nous serons mieux préparés la prochaine fois. 
+Nous estimons que notre vélocité est suffisante afin de réaliser le projet dans les temps.
+
+Rapport par : Quentin Henrard
 
