@@ -6,11 +6,12 @@
 
 # A. Bonne pratiques
 
+Nous nous organisons à l'aide d'un github project et d'un groupe discord. Sur le github nous avons réparti les différentes US et taches techniques à faire en nous les assignant à l'aide du système de github project. Nous travaillons avec un sytème de P0 -> P3 pour indiquer le niveau de priorité pour les taches à réaliser, P0 étant le niveau le plus important. Le discord est principalement utilisé pour s'échanger des idées et prévoir les rendez-vous. Nous allons faire en sorte que le matériel soit justement échangé entre chaque personne qui se penche sur l'aspect électronnique
 
 
 # B. Organisation du code
 
-Le code utilisé par notre robot sera trouvable sur un repository GitHub.
+Le code utilisé est mis à jour dès qu'il est à une étape fonctionnelle sur notre repository avec des branches main pour tester les différents aspects de comportement, communication, etc.
 
 # C. Utilisation de git
 
