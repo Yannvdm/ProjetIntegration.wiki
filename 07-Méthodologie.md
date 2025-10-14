@@ -6,7 +6,7 @@
 
 # A. Bonne pratiques
 
-Nous nous organisons à l'aide d'un github project et d'un groupe discord. Sur le github nous avons réparti les différentes US et taches techniques à faire en nous les assignant à l'aide du système de github project. Nous travaillons avec un sytème de P0 -> P3 pour indiquer le niveau de priorité pour les taches à réaliser, P0 étant le niveau le plus important. Le discord est principalement utilisé pour s'échanger des idées et prévoir les rendez-vous. Nous allons faire en sorte que le matériel soit justement échangé entre chaque personne qui se penche sur l'aspect électronnique
+Nous nous organisons à l’aide d’un GitHub project et d’un groupe Discord. Sur le GitHub, nous avons réparti les différentes US et tâches techniques en nous les assignant à l’aide du système de GitHub project. Nous travaillons avec un système P0 -> P3 pour indiquer le niveau de priorité des tâches à réaliser, P0 étant le niveau le plus important. Le Discord est principalement utilisé pour s'échanger des idées et prévoir les rendez-vous. Nous allons faire en sorte que le matériel soit justement échangé entre chaque personne qui se penche sur l’aspect électronique.
 
 
 # B. Organisation du code
