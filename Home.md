@@ -8,4 +8,3 @@ Nous créons un robot qui tend à participer au concours Européen de robotique.
 
 
 
-## US Algorithme de détection - Yann Vandermeulen
