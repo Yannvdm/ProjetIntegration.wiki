@@ -17,9 +17,9 @@
 | VANDERMEULEN | Yann    | he202360  |
 | WILLEMS      | Julien  | he202415  |
 
-**Lien vers le résumé des activités :**
+**Lien vers le résumé des activités :** [Activités](https://github.com/Yannvdm/ProjetIntegration)
 
-**Lien vers le gestionnaire de sources :**
+**Lien vers le gestionnaire de sources :** [Code](https://github.com/Yannvdm/ProjetIntegration)
 
 **Lien vers le gestionnaire de tâches :** [ProjetIntegration · GitHub](https://github.com/users/Yannvdm/projects/1)
 
