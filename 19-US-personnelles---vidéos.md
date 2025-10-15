@@ -14,5 +14,12 @@
 > 
 > - 6. ce qui a été mis en place pour tester
 
-## US Algorithme de détection - Yann Vandermeulen
+| Étudiant          | US personnelle          | Lien vers l'US                                                                                                         |
+| ----------------- | ----------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| DEVIS Xavier      | Suivi des lignes        | https://github.com/users/Yannvdm/projects/1/views/1?pane=issue&itemId=131767305&issue=Yannvdm%7CProjetIntegration%7C6  |
+| HENRARD Quentin   |                         |                                                                                                                        |
+| ROBERT Charles    | Communication pico      | https://github.com/users/Yannvdm/projects/1/views/1?pane=issue&itemId=131768564&issue=Yannvdm%7CProjetIntegration%7C8  |
+| VANDERMEULEN Yann | Algorithme de détection | https://github.com/users/Yannvdm/projects/1/views/1?pane=issue&itemId=131770002&issue=Yannvdm%7CProjetIntegration%7C12 |
+| WILLEMS Julien    |                         |                                                                                                                        |
 
+## US Algorithme de détection - Yann Vandermeulen

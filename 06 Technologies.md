@@ -47,5 +47,3 @@ Détection d'un obstacle en face du robot.
 > Pas encore testé donc peut pas dire si ce sera suffisant.
 
 ## Software
-
-

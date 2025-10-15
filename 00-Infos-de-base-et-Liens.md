@@ -11,11 +11,11 @@
 
 | Nom          | Prénom  | Matricule |
 | ------------ | ------- | --------- |
-| DEVIS        | Xavier  |   202354  |
-| HENRARD      | Quentin |           |
-| ROBERT       | Charles |           |
-| VANDERMEULEN | Yann    |           |
-| WILLEMS      | Julien  |           |
+| DEVIS        | Xavier  | he202354  |
+| HENRARD      | Quentin | he202332  |
+| ROBERT       | Charles | he202433  |
+| VANDERMEULEN | Yann    | he202360  |
+| WILLEMS      | Julien  | he202415  |
 
 **Lien vers le résumé des activités :**
 

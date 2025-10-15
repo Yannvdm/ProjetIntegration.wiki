@@ -21,3 +21,7 @@ Nous avons aussi discuté de généralités ainsi que certains points à consid�
 **Réunion 2**
 
 Monsieur Dubruille nous a donné une base roulante de robot de sorte à ce que nous puissions expérimenter avec et développer des algorithmes assurant le bon déplacement du robot.
+
+**Réunion 3 : 2025-10-25**
+
+Nous avons eu une petite réunion avec le client, de sorte à poser quelques questions techniques mais aussi clarifier si le projet prenait une direction satisfaisante.

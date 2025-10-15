@@ -4,7 +4,8 @@
 
 ## Obligations générales
 
-## Objets à prendre 
+## Objets à prendre
+
 - Avoir plusieurs batteries (pouvoir)
 - [[Poster technique]]
 - [[Robot principal]]
