@@ -1,4 +1,4 @@
-# Wiki du projet d'intégration
+# Wiki du projet d'intégratio
 
 [Espace Code](https://github.com/Yannvdm/ProjetIntegration)
 
