@@ -14,4 +14,5 @@
 > 
 > - 6. ce qui a été mis en place pour tester
 
+## US Algorithme de détection - Yann Vandermeulen
 
