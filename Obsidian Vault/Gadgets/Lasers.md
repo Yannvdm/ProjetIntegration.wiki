@@ -1,3 +1,0 @@
-- 1 et 1M acceptés   
-- 2 tolérés si le rayon laser n’est jamais projeté en dehors de l’aire de jeu, et s’il est éteint quand le robot ne touche pas l’aire de jeu.
-- 2M, 3R, 3B et 4 sont formellement interdits

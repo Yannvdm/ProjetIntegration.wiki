@@ -1,3 +1,0 @@
-- Diamètre d'au moins 20mm
-- Placé au sommet
-- Doit provoquer un arrêt immédiat du système

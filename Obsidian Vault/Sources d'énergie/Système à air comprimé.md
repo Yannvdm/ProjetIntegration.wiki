@@ -1,1 +1,0 @@
-- Pas au-delà des 4 bars sauf si système fermé commercial

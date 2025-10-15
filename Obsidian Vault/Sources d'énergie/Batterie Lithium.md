@@ -1,4 +1,0 @@
-- Chargeur adapté à présenter impérativement aux homologations
-- Batteries en permanence dans des sacs ignifuges du commerce, non modifiés
-- Un système pour détecter les sous-charges est très fortement recommandé
-- Exceptions selon certaines batteries, voir règlement page 11

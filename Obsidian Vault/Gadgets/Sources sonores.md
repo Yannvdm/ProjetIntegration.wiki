@@ -1,1 +1,0 @@
-- Ne doit pas dépasser les 80dB à 1 mètre du robot
