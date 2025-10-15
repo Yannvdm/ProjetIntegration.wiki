@@ -6,8 +6,8 @@ Nous n'allons probablement pas faire usage de compétences de notre formation te
 
 - Développement → Pour l'algorithmie du robot ;
 
-- Linux → Le « cerveau » du robot sera sûrement un petit ordinateur comme un Raspberry Pi, qui opèra sous une distribution de Linux ;
+- Linux → Le « cerveau » du robot sera un petit ordinateur comme un Raspberry Pi, qui opèra sous une distribution de Linux ;
 
-- Réseau → Le concours mentionne l'utilisation du Wifi comme technologie de communication autorisée. Ce n'est pas à exclure que nous y fassions appel si le besoin se présente ;
+- Réseau → La communication entre le Raspberry pi, le pc et le pi pico W se fera en wifi ce qui nous fera utiliser des compétences en Réseau ;
 
 - Électronique → C'est relativement vaste comme aspect mais nous devrons intéragir avec des composants qui n'ont pas été vus au laboratoire, donc lire leur fiche technique pour apprendre comment nous en servir, les brancher correctement, faire des tests divers et variés, éventuellement réaliser un PCB et donc faire de la soudure…
