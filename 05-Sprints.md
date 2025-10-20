@@ -34,6 +34,7 @@
 > ***** de ce que vous pouriez faire pour améliorer votre productivité ?
 > (Le fichier résumé des activités fourni, qui permet de bien comprendre l'état du projet et l'apport de chacun, à remplir par chacun  avant les sprint retrospectives.)
 
+## Sprint 1
 Pour ce sprint 1, les us choisient étaient les us :
 
     - Déplacement
@@ -56,4 +57,25 @@ Le sprint c'est bien passé dans sa globalité. Au début nous avons eu du mal a
 Nous estimons que notre vélocité est suffisante afin de réaliser le projet dans les temps.
 
 Rapport par : Quentin Henrard
+
+## Sprint 2
+
+Roles des étudiants : 
+ - Scrum Master : Yann Vandermeulen
+ - Produc Owner : Xavier Devis
+
+US choisies pour ce sprint : 
+<img width="1417" height="516" alt="image" src="https://github.com/user-attachments/assets/27d47ab1-72dd-4b06-9284-a2c5d3286fff" />
+
+Nb heures : ~32h (à vérifer)
+
+Nous utilisons toujours discord pour communiquer, nous avons contacté notre client via teams et nous nous sommes réuni avec lui pour parler plus en profondeur de ses attentes. Nous avons fait aussi plusieurs réunions avec tous les étudiants du groupe pour plannifier et se répartir les taches.
+
+Pour cause des 24h vélo il n'y aura pas de démo pour le sprint 2
+
+(à compléter)
+
+Rédigé par Yann Vandermeulen
+
+
 
