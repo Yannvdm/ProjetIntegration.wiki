@@ -63,17 +63,33 @@ Rapport par : Quentin Henrard
 Roles des étudiants : 
  - Scrum Master : Yann Vandermeulen
  - Produc Owner : Xavier Devis
+ - Scrum Team : Julliens Willems, Charles Robert, Quentin Henrard
 
+Tous présents
+
+### A)
+Responsable : Yann Vandermeulen
+
+Nous avons peu utilisé le planning poker car nous nous sommes concentrés sur la définition des US personnalisées et chacun a décidé la difficulté de sons US
+ 
 US choisies pour ce sprint : 
 <img width="1417" height="516" alt="image" src="https://github.com/user-attachments/assets/27d47ab1-72dd-4b06-9284-a2c5d3286fff" />
 
-Nb heures : ~32h (à vérifer)
+Nb heures : ~32h 
 
-Nous utilisons toujours discord pour communiquer, nous avons contacté notre client via teams et nous nous sommes réuni avec lui pour parler plus en profondeur de ses attentes. Nous avons fait aussi plusieurs réunions avec tous les étudiants du groupe pour plannifier et se répartir les taches.
+### B)
+Responsable : 
 
-Pour cause des 24h vélo il n'y aura pas de démo pour le sprint 2
+Nous utilisons toujours discord pour communiquer, nous avons contacté notre client via teams et nous nous sommes réuni avec lui pour parler plus en profondeur de ses attentes. Nous avons fait aussi plusieurs réunions avec les membres du groupe pour planifier et se répartir les taches. Lorsque le temps nous le permet nous essayons de nous voir pour avancer tous ensemble sur le robot
 
-(à compléter)
+### C)
+Responsable :
+La démo étant une vidéo de présentation, les retours ne sont pas encore parvenus 
+
+### D)
+Responsable : 
+
+Ce sprint a été un plus lent que le sprint 1 du à une erreur de commande pour la caméra et la compréhension du fonctionnement de la charge des batteries lipo, néanmoins nous avons trouvé des moyens de faire du travail de notre coté sans avoir besoin du robot physique. Le github project a été bien utilisé pour se répartir les taches
 
 Rédigé par Yann Vandermeulen
 
