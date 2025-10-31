@@ -35,6 +35,19 @@
 > (Le fichier résumé des activités fourni, qui permet de bien comprendre l'état du projet et l'apport de chacun, à remplir par chacun  avant les sprint retrospectives.)
 
 ## Sprint 1
+
+Roles des étudiants : 
+ - Scrum Master : Charles Robert
+ - Produc Owner : Yann Vandermeulen
+ - Scrum Team : Juliens Willems, Quentin Henrard, Xavier Devis
+
+Tous présents
+
+### A) Sprint Planning Meeting
+Responsable : Quentin Henrard
+
+Nous avons utilisé le poker planning sous forme de carte pour pouvoir définir chacun son ressenti sur les différentes US et taches à réaliser
+
 Pour ce sprint 1, les us choisient étaient les us :
 
     - Déplacement
@@ -49,11 +62,21 @@ Nous avions aussi la tache technique : Installation du capteur à ultrasons
 
 Total de points : 23
 
-Nous avons principalement communiquer avec Discord et lors de réunions aux logettes d'électroniques. Les réunions sont fixées a l'avance, et les personnes présentes dépendent des disponnibilités mais nous essayons de tous être la a chaque réunion.
+### B) Daily Scrum Meeting
 
-Lors de la réuinon, nous disons chacun ce que nous avons fait, chacun explique sa vision des choses et donne son avis sur ce qu'il reste a faire, nous travaillons sur certains aspects plus physique du robots ensemble, puis nous nous repartissons les taches pour le prochain meeting.
+Responsable : Xavier Devis
 
-Le sprint c'est bien passé dans sa globalité. Au début nous avons eu du mal a nous lancer et a comprendre la méthodologie de travail mais nous avons trouver un bon equilibre dans l'équipe et nous sommes plus efficaces aujourd'hui. Le premier sprint nous a permis de nous rendre compte de nos capacités pour les sprints suivants et nous serons mieux préparés la prochaine fois. 
+Nous avons principalement communiquer avec Discord et lors de réunions aux logettes d'électroniques. Les réunions sont fixées a l'avance, et les personnes présentes dépendent des disponibilités mais nous essayons de tous être la a chaque réunion. Lors des réunions, nous disons chacun ce que nous avons fait, chacun explique sa vision des choses et donne son avis sur ce qu'il reste a faire, nous travaillons sur certains aspects plus physique du robots ensemble, puis nous nous repartissons les taches pour le prochain meeting.
+
+### C) Sprint Review
+Responsable : Charles Robert
+
+La démo c'est bien déroulée, nous avons pu montrer l'état d'avancement du Robot avec ses fonctionnalités de bases et les professeurs étaient satisfaits. Nous avons montré les logs apparaissant sur la page web ainsi que la détection d'obstacle grace au capteur à ultrasons et le comportement du robot par la suite d'une détection
+
+### D) Sprint Retrospective
+Responsable : Yann Vandermeulen
+
+Le sprint c'est bien passé dans sa globalité. Au début nous avons eu du mal a nous lancer et a comprendre la méthodologie de travail mais nous avons trouver un bon équilibre dans l'équipe et nous sommes plus efficaces aujourd'hui. Le premier sprint nous a permis de nous rendre compte de nos capacités pour les sprints suivants et nous serons mieux préparés la prochaine fois. 
 Nous estimons que notre vélocité est suffisante afin de réaliser le projet dans les temps.
 
 Rapport par : Quentin Henrard
@@ -67,7 +90,7 @@ Roles des étudiants :
 
 Tous présents
 
-### A)
+### A) Sprint Planning Meeting
 Responsable : Yann Vandermeulen
 
 Nous avons peu utilisé le planning poker car nous nous sommes concentrés sur la définition des US personnalisées et chacun a décidé la difficulté de sons US
@@ -75,19 +98,19 @@ Nous avons peu utilisé le planning poker car nous nous sommes concentrés sur l
 US choisies pour ce sprint : 
 <img width="1417" height="516" alt="image" src="https://github.com/user-attachments/assets/27d47ab1-72dd-4b06-9284-a2c5d3286fff" />
 
-Nb heures : ~32h 
+Nb heures : ~22h 
 
-### B)
-Responsable : 
+### B) Daily Scrum Meeting
+Responsable : Julien Willems
 
 Nous utilisons toujours discord pour communiquer, nous avons contacté notre client via teams et nous nous sommes réuni avec lui pour parler plus en profondeur de ses attentes. Nous avons fait aussi plusieurs réunions avec les membres du groupe pour planifier et se répartir les taches. Lorsque le temps nous le permet nous essayons de nous voir pour avancer tous ensemble sur le robot
 
-### C)
-Responsable :
+### C) Sprint Review
+Responsable : Xavier Devis
 La démo étant une vidéo de présentation, les retours ne sont pas encore parvenus 
 
-### D)
-Responsable : 
+### D) Sprint Retrospective
+Responsable : Charles Robert
 
 Ce sprint a été un plus lent que le sprint 1 du à une erreur de commande pour la caméra et la compréhension du fonctionnement de la charge des batteries lipo, néanmoins nous avons trouvé des moyens de faire du travail de notre coté sans avoir besoin du robot physique. Le github project a été bien utilisé pour se répartir les taches
 
