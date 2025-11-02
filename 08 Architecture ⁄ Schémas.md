@@ -7,4 +7,10 @@
 > F . Quels sont vos configurations ? (Fichiers de config à mettre dans le git, attention aux données sensibles.)
 > G. Tout document utile pour bien comprendre le projet.
 
+# A. Schéma électrique
 
+Le projet a actuellement pour schéma électrique ceci :
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-02-16-00-17-image.png)
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-02-16-14-09-image.png)
