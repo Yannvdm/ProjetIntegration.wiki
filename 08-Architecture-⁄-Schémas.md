@@ -9,8 +9,12 @@
 
 # A. Schéma électrique
 
+Pour rappel, le projet est un robot et il n'a donc pas été nécessaire de dresser des schémas que l'on ferait plus habituellement pour des applications purement logicielles.
+
 Le projet a actuellement pour schéma électrique ceci :
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-02-16-00-17-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/be491ad3-15ea-4c35-a718-8238b70a9aae" />
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-02-16-14-09-image.png)
+Si ce schéma devait être traduit de sorte à être plus compréhensible pour Monsieur Tout-le-monde, cela donnerait ceci :
+
+<img alt="image" src="https://github.com/user-attachments/assets/924b3ef9-998e-45d8-a6c2-654265145f66" />
