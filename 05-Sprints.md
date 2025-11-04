@@ -38,7 +38,7 @@
 
 Roles des étudiants : 
  - Scrum Master : Charles Robert
- - Produc Owner : Yann Vandermeulen
+ - Product Owner : Yann Vandermeulen
  - Scrum Team : Juliens Willems, Quentin Henrard, Xavier Devis
 
 Tous présents
@@ -85,7 +85,7 @@ Rapport par : Quentin Henrard
 
 Roles des étudiants : 
  - Scrum Master : Yann Vandermeulen
- - Produc Owner : Xavier Devis
+ - Product Owner : Xavier Devis
  - Scrum Team : Julliens Willems, Charles Robert, Quentin Henrard
 
 Tous présents
