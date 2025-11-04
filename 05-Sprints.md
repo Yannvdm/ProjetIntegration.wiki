@@ -116,5 +116,34 @@ Ce sprint a été un plus lent que le sprint 1 du à une erreur de commande pour
 
 Rédigé par Yann Vandermeulen
 
+## Sprint 3
+
+Roles des étudiants : 
+ - Scrum Master : Julliens Willems
+ - Product Owner : Charles Robert
+ - Scrum Team : Yann Vandermeulen, Xavier Devis, Quentin Henrard
+
+Tous présents
+
+### A) Sprint Planning Meeting
+Responsable : Charles Robert
+
+Nous avons discuté de l'avancement et la planification de notre sprint. Nous devons continuer  travailler sur nos US, une est terminée mais il faut encore la tester et l'améliorer
+
+Nb heures : 
+
+### B) Daily Scrum Meeting
+Responsable : Julien Willems
+
+Nous utilisons toujours discord pour communiquer, nous avons contacté notre client via teams et nous nous sommes réuni avec lui pour parler plus en profondeur de ses attentes. Nous avons fait aussi plusieurs réunions avec les membres du groupe pour planifier et se répartir les taches. Lorsque le temps nous le permet nous essayons de nous voir pour avancer tous ensemble sur le robot
+
+### C) Sprint Review
+Responsable : 
+
+### D) Sprint Retrospective
+Responsable : 
+
+
+
 
 
