@@ -138,10 +138,12 @@ Responsable : Julien Willems
 Nous utilisons toujours discord pour communiquer, nous avons contacté notre client via teams et nous nous sommes réuni avec lui pour parler plus en profondeur de ses attentes. Nous avons fait aussi plusieurs réunions avec les membres du groupe pour planifier et se répartir les taches. Lorsque le temps nous le permet nous essayons de nous voir pour avancer tous ensemble sur le robot
 
 ### C) Sprint Review
-Responsable : 
+Responsable : Yann Vandermeulen
+
 
 ### D) Sprint Retrospective
-Responsable : 
+Responsable : Quentin Henrard
+
 
 
 
