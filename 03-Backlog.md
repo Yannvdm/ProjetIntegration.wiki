@@ -53,4 +53,6 @@ Lors d'un match, il est imposé que l'arbitre puisse facilement actionner le bou
 
 - Epic 5 : Déploiement & Hébergement → Relatif à tout ce qui permettra d'accéder à l'information diffusée par le robot, pour éventuellement visualiser son comportement.
 
+- Epic 6 : Une simulation permettant de sélectionner différents paramètres afin d’aider à choisir la stratégie la plus adaptée pour le robot.
+
 # C. Priorisation des User Stories
