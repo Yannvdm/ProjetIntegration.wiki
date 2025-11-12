@@ -144,6 +144,7 @@ Responsable : Yann Vandermeulen
 ### D) Sprint Retrospective
 Responsable : Quentin Henrard
 
+Le sprint s'est bien passé bien que globalement plus lent. Nous avons eu quelques problèmes ralentissant la progression comme, par exemple, la compression d'image. Le bouton d'arret d'urgence, la detection de ligne infrarouge, le système de reconnaissance d'image et la plateforme web ont globalement bien avancés. Nous avons sommes restés sur les mêmes plateformes de de travail (github, projet, discord, ...) pour organiser et mener a bien ce sprint.
 
 
 
