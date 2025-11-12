@@ -130,7 +130,7 @@ Responsable : Charles Robert
 
 Nous avons discuté de l'avancement et la planification de notre sprint. Nous devons continuer  travailler sur nos US, une est terminée mais il faut encore la tester et l'améliorer
 
-Nb heures : 
+Nb heures : ~40h
 
 ### B) Daily Scrum Meeting
 Responsable : Julien Willems
@@ -140,13 +140,33 @@ Nous utilisons toujours discord pour communiquer, nous avons contacté notre cli
 ### C) Sprint Review
 Responsable : Yann Vandermeulen
 
+La démonstration s'est bien passée, nous avons pu montrer les avancements dans la reconnaissance d'image tournant sur le rasperry pi, la première itération du système guidage de ligne, le fonctionnement du bouton d'arrêt d'urgence. Les retours ont été positifs et les jurys ont hate pour la suite.
 
 ### D) Sprint Retrospective
 Responsable : Quentin Henrard
 
-Le sprint s'est bien passé bien que globalement plus lent. Nous avons eu quelques problèmes ralentissant la progression comme, par exemple, la compression d'image. Le bouton d'arret d'urgence, la detection de ligne infrarouge, le système de reconnaissance d'image et la plateforme web ont globalement bien avancés. Nous avons sommes restés sur les mêmes plateformes de de travail (github, projet, discord, ...) pour organiser et mener a bien ce sprint.
+Le sprint s'est bien passé, bien que globalement plus lent. Nous avons eu quelques problèmes ralentissant la progression comme, par exemple, la compression d'image. Le bouton d'arrêt d'urgence, la détection de ligne infrarouge, le système de reconnaissance d'image et la plateforme web ont globalement bien avancé. Nous avons sommes restés sur les mêmes plateformes de de travail (github, projet, discord, ...) pour organiser et mener a bien ce sprint.
 
+Rédigé par : Xavier Devis
 
+## Sprint 4
+
+Roles des étudiants : 
+ - Scrum Master : 
+ - Product Owner : 
+ - Scrum Team : 
+
+### A) Sprint Planning Meeting
+Responsable : 
+
+### B) Daily Scrum Meeting
+Responsable : 
+
+### C) Sprint Review
+Responsable : 
+
+### D) Sprint Retrospective
+Responsable : 
 
 
 
