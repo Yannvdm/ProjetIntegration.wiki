@@ -86,7 +86,7 @@ Rapport par : Quentin Henrard
 Roles des étudiants : 
  - Scrum Master : Yann Vandermeulen
  - Product Owner : Xavier Devis
- - Scrum Team : Julliens Willems, Charles Robert, Quentin Henrard
+ - Scrum Team : Juliens Willems, Charles Robert, Quentin Henrard
 
 Tous présents
 
@@ -119,7 +119,7 @@ Rédigé par Yann Vandermeulen
 ## Sprint 3
 
 Roles des étudiants : 
- - Scrum Master : Julliens Willems
+ - Scrum Master : Juliens Willems
  - Product Owner : Charles Robert
  - Scrum Team : Yann Vandermeulen, Xavier Devis, Quentin Henrard
 
@@ -145,19 +145,22 @@ La démonstration s'est bien passée, nous avons pu montrer les avancements dans
 ### D) Sprint Retrospective
 Responsable : Quentin Henrard
 
-Le sprint s'est bien passé, bien que globalement plus lent. Nous avons eu quelques problèmes ralentissant la progression comme, par exemple, la compression d'image. Le bouton d'arrêt d'urgence, la détection de ligne infrarouge, le système de reconnaissance d'image et la plateforme web ont globalement bien avancé. Nous avons sommes restés sur les mêmes plateformes de de travail (github, projet, discord, ...) pour organiser et mener a bien ce sprint.
+Le sprint s'est bien passé, bien que globalement plus lent. Nous avons eu quelques problèmes ralentissant la progression comme, par exemple, la reconnaissance de couleur avec le modèle de reconnaissance sur le pi embarqué. Le bouton d'arrêt d'urgence, la détection de ligne infrarouge, le système de reconnaissance d'image et la plateforme web ont globalement bien avancé. Nous avons sommes restés sur les mêmes plateformes de de travail (github, projet, discord, ...) pour organiser et mener a bien ce sprint.
 
 Rédigé par : Xavier Devis
 
 ## Sprint 4
 
 Roles des étudiants : 
- - Scrum Master : 
- - Product Owner : 
- - Scrum Team : 
+ - Scrum Master : Xavier Devis
+ - Product Owner : Juliens Willems
+ - Scrum Team : Yann Vandermeulen, Quentin Henrard, Charles Robert
 
 ### A) Sprint Planning Meeting
-Responsable : 
+Responsable : Xavier Devis
+
+Pour ce sprint, nous allons terminer nos US personnelles, commencer les simulations et pouvoir doucement combiner tous les systèmes du robot ensemble. Nous allons aussi ajuster les comportements du robot pour qu'il soit moins rapide et plus efficace.
+
 
 ### B) Daily Scrum Meeting
 Responsable : 
