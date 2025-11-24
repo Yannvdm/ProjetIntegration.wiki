@@ -23,4 +23,4 @@
 
 **Lien vers le gestionnaire de tâches :** [ProjetIntegration · GitHub](https://github.com/users/Yannvdm/projects/1)
 
-**Lien vers le getionnaire de temps :**
+**Lien vers le getionnaire de temps :** [Clockify Integration](https://app.clockify.me/projects/6920962d98c5040c518bac3d/edit#status)
