@@ -39,7 +39,7 @@
 Roles des étudiants : 
  - Scrum Master : Charles Robert
  - Product Owner : Yann Vandermeulen
- - Scrum Team : Juliens Willems, Quentin Henrard, Xavier Devis
+ - Scrum Team : Julien Willems, Quentin Henrard, Xavier Devis
 
 Tous présents
 
@@ -86,7 +86,7 @@ Rapport par : Quentin Henrard
 Roles des étudiants : 
  - Scrum Master : Yann Vandermeulen
  - Product Owner : Xavier Devis
- - Scrum Team : Juliens Willems, Charles Robert, Quentin Henrard
+ - Scrum Team : Julien Willems, Charles Robert, Quentin Henrard
 
 Tous présents
 
@@ -119,7 +119,7 @@ Rédigé par Yann Vandermeulen
 ## Sprint 3
 
 Roles des étudiants : 
- - Scrum Master : Juliens Willems
+ - Scrum Master : Julien Willems
  - Product Owner : Charles Robert
  - Scrum Team : Yann Vandermeulen, Xavier Devis, Quentin Henrard
 
@@ -133,7 +133,7 @@ Nous avons discuté de l'avancement et la planification de notre sprint. Nous de
 Nb heures : ~40h
 
 ### B) Daily Scrum Meeting
-Responsable : Julien Willems
+Responsable : Quentin Henrard
 
 Nous utilisons toujours discord pour communiquer, nous avons contacté notre client via teams et nous nous sommes réuni avec lui pour parler plus en profondeur de ses attentes. Nous avons fait aussi plusieurs réunions avec les membres du groupe pour planifier et se répartir les taches. Lorsque le temps nous le permet nous essayons de nous voir pour avancer tous ensemble sur le robot
 
@@ -143,17 +143,20 @@ Responsable : Yann Vandermeulen
 La démonstration s'est bien passée, nous avons pu montrer les avancements dans la reconnaissance d'image tournant sur le rasperry pi, la première itération du système guidage de ligne, le fonctionnement du bouton d'arrêt d'urgence. Les retours ont été positifs et les jurys ont hate pour la suite.
 
 ### D) Sprint Retrospective
-Responsable : Quentin Henrard
+Responsable : Julien Willems
 
 Le sprint s'est bien passé, bien que globalement plus lent. Nous avons eu quelques problèmes ralentissant la progression comme, par exemple, la reconnaissance de couleur avec le modèle de reconnaissance sur le pi embarqué. Le bouton d'arrêt d'urgence, la détection de ligne infrarouge, le système de reconnaissance d'image et la plateforme web ont globalement bien avancé. Nous avons sommes restés sur les mêmes plateformes de de travail (github, projet, discord, ...) pour organiser et mener a bien ce sprint.
 
 Rédigé par : Xavier Devis
 
 ## Sprint 4
+<img width="1587" height="598" alt="image" src="https://github.com/user-attachments/assets/fe156b88-a2ce-4756-9304-4d395cf29edc" />
+<img width="1612" height="723" alt="image" src="https://github.com/user-attachments/assets/b2bb7733-4039-4b88-92db-d212c77bed47" />
+
 
 Roles des étudiants : 
  - Scrum Master : Xavier Devis
- - Product Owner : Juliens Willems
+ - Product Owner : Julien Willems
  - Scrum Team : Yann Vandermeulen, Quentin Henrard, Charles Robert
 
 ### A) Sprint Planning Meeting
@@ -163,13 +166,35 @@ Pour ce sprint, nous allons terminer nos US personnelles, commencer les simulati
 
 
 ### B) Daily Scrum Meeting
-Responsable : 
+Responsable : Charles Robert
 
 ### C) Sprint Review
-Responsable : 
+Responsable : Yann Vandermeulen
 
 ### D) Sprint Retrospective
-Responsable : 
+Responsable : Julien Willems
+
+Rédigé par : Yann Vandermeulen
+
+## Sprint 5
+
+Roles des étudiants : 
+ - Scrum Master : Quentin Henrard
+ - Product Owner : Xavier Devis
+ - Scrum Team : Yann Vandermeulen, , Charles Robert, Julien Willems
+
+### A) Sprint Planning Meeting
+Responsable : Julien Willems
+
+
+### B) Daily Scrum Meeting
+Responsable : Charles Robert
+
+### C) Sprint Review
+Responsable : Quentin Henrard
+
+### D) Sprint Retrospective
+Responsable : Yann Vandermeulen
 
 
 
