@@ -2,7 +2,7 @@
 > A (suite). Maquettes ou schémas en support
 > B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes
 > C. Liste des contraintes (techniques, financières, technologiques, utilisateurs, …)
-
+ 
 # A. Objectif et description du projet
 
 Notre projet consiste à concevoir un robot mobile autonome qui tend à participer à la compétition de robotique européenne. L’objectif du concours est de créer un robot capable de récupérer de petits objets (symbolisant des noisettes) disposés sur un plateau, puis de les déposer dans une zone cible. Ce scénario s’inspire du comportement d’un écureuil qui collecte ses noisettes pour les stocker avant l’hiver.
