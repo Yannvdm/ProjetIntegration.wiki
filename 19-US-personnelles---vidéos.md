@@ -24,7 +24,10 @@
 
 # US Reconnaissance Visuelle - Yann Vandermeulen
 
-[Lien Vidéo](https://youtu.be/gK6w9xENYS4?si=wsQN5wyTRqwLE6Eg)
+[Lien Vidéo Demo Pratique](https://youtu.be/gK6w9xENYS4?si=wsQN5wyTRqwLE6Eg)
+
+[Lien Vidéo Demo 2 Backlog, Tests, ... ](https://youtu.be/AscOZy4k_c8)
+
 
 ## Explication
 Le robot doit être capable de pouvoir différencier des boites de différentes couleurs, les reconnaitre avec un taux élevé de fiabilité et de pouvoir prendre des décisions par la suite.
