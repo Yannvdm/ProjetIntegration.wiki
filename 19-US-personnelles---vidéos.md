@@ -17,7 +17,7 @@
 | Étudiant          | US personnelle          | Lien vers l'US                                                                                                         |
 | ----------------- | ----------------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | DEVIS Xavier      | Suivi des lignes        | https://github.com/users/Yannvdm/projects/1/views/1?pane=issue&itemId=131767305&issue=Yannvdm%7CProjetIntegration%7C6  |
-| HENRARD Quentin   |                         |                                                                                                                        |
+| HENRARD Quentin   |      Préhension d'objet                   |        /                                                                                                                |
 | ROBERT Charles    | Communication pico      | https://github.com/users/Yannvdm/projects/1/views/1?pane=issue&itemId=131768564&issue=Yannvdm%7CProjetIntegration%7C8  |
 | VANDERMEULEN Yann | Algorithme de détection | https://github.com/users/Yannvdm/projects/1/views/1?pane=issue&itemId=131770002&issue=Yannvdm%7CProjetIntegration%7C12 |
 | WILLEMS Julien    |                         |                                                                                                                        |
