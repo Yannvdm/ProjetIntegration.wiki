@@ -168,15 +168,24 @@ Pour ce sprint, nous allons terminer nos US personnelles, commencer les simulati
 ### B) Daily Scrum Meeting
 Responsable : Charles Robert
 
+Nous avons fait plusieurs réunions et avons bien définit ce qu'il reste à faire avant le sprint 5
+
 ### C) Sprint Review
 Responsable : Yann Vandermeulen
+
+La démo s'est bien déroulée, les professeurs ont hate de voir la suite du projet
 
 ### D) Sprint Retrospective
 Responsable : Julien Willems
 
+Ce sprint bien que plus calme que les précédents nous a permis de commencer à préparer la mise en commun de toutes nos US pour le sprint 5
+
 Rédigé par : Yann Vandermeulen
 
 ## Sprint 5
+
+<img width="2184" height="969" alt="image" src="https://github.com/user-attachments/assets/acd204cc-d061-49a0-a567-9b2b04c599c5" />
+<img width="2125" height="790" alt="image" src="https://github.com/user-attachments/assets/39c000d2-7a0e-44e3-96c1-cc6c182908c5" />
 
 Roles des étudiants : 
  - Scrum Master : Quentin Henrard
@@ -186,15 +195,22 @@ Roles des étudiants :
 ### A) Sprint Planning Meeting
 Responsable : Julien Willems
 
+Nous avons répartit les dernières taches équitablement pour pouvoir bien entamer le sprint 5
 
 ### B) Daily Scrum Meeting
 Responsable : Charles Robert
 
+Nous faisons en sorte que les liaisons de nos US se fassent, nous combinons tout pour que le robot soit fonctionnel
+
 ### C) Sprint Review
 Responsable : Quentin Henrard
 
+A cause d'un problème de dernière minute nous n'avons pas pu faire une démo correcte devant les professeurs, mais nous avons montré des vidéos pour prouver le fonctionnement du suivi de ligne
+
 ### D) Sprint Retrospective
 Responsable : Yann Vandermeulen
+
+Nous avons réussi à combiner certaines parties ensemble pour le robot mais il y a encore quelques détails à corriger
 
 
 
