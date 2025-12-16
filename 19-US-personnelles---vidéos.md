@@ -18,7 +18,7 @@
 | ----------------- | ----------------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | DEVIS Xavier      | Suivi des lignes        | https://github.com/users/Yannvdm/projects/1/views/1?pane=issue&itemId=131767305&issue=Yannvdm%7CProjetIntegration%7C6  |
 | HENRARD Quentin   |      Préhension d'objet                   |        /                                                                                                                |
-| ROBERT Charles    | Communication pico      | https://github.com/users/Yannvdm/projects/1/views/1?pane=issue&itemId=131768564&issue=Yannvdm%7CProjetIntegration%7C8  |
+| ROBERT Charles    | Communication pico      | https://github.com/Yannvdm/ProjetIntegration/issues/26  |
 | VANDERMEULEN Yann | Algorithme de détection | https://github.com/users/Yannvdm/projects/1/views/1?pane=issue&itemId=131770002&issue=Yannvdm%7CProjetIntegration%7C12 |
 | WILLEMS Julien    |                         |                                                                                                                        |
 
@@ -75,6 +75,12 @@ Ce module, basé sur le framework **Flask**, sert d'interface de contrôle et de
     * L'endpoint `/status` est la principale voie de communication : il est interrogé par l'interface web pour **récupérer** l'état complet au format **JSON**.
 * **Contrôle à Distance** :
     * Les endpoints `/start` et `/stop` servent de passerelle : lorsqu'un utilisateur y accède (via l'interface web), le serveur **publie** immédiatement la commande correspondante sur le topic MQTT `robot/command`, permettant ainsi le contrôle externe du robot.
+
+
+
+# us Charles - Simulation 
+
+https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G01-RobotCompagnie/Documents%20partages/G01-RobotCompagnie/Vid%C3%A9os-US-perso/[Charles_ROBERT_US_PERSO_2(AMELIORER).mp4](https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G01-RobotCompagnie/Documents%20partages/G01-RobotCompagnie/Vid%C3%A9os-US-perso/Charles_ROBERT_US_PERSO_2(AMELIORER).mp4?csf=1&web=1&e=QAyzgP)?csf=1&web=1&e=QAyzgP
 
 
 
