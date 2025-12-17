@@ -26,3 +26,4 @@ Règles & Score | - Calcul des points : 1 pt (Nid) vs 3 pts (GM).- Pénalité de
 
 </div><div _ngcontent-ng-c3166414397="" hide-from-message-actions="" class="table-footer hide-from-message-actions ng-star-inserted"></div></div></table-block></response-element></div></div>
 
+<img width="1830" height="618" alt="image" src="https://github.com/Yannvdm/ProjetIntegration/blob/main/Copie%20d'%C3%A9cran_20251217_103409.png" />
