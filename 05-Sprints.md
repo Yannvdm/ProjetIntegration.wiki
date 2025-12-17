@@ -96,7 +96,7 @@ Responsable : Yann Vandermeulen
 Nous avons peu utilisé le planning poker car nous nous sommes concentrés sur la définition des US personnalisées et chacun a décidé la difficulté de sons US
  
 US choisies pour ce sprint : 
-<img width="1417" height="516" alt="image" src="https://github.com/user-attachments/assets/27d47ab1-72dd-4b06-9284-a2c5d3286fff" />
+<img alt="image" src="https://github.com/user-attachments/assets/27d47ab1-72dd-4b06-9284-a2c5d3286fff" />
 
 Nb heures : ~22h 
 
@@ -150,8 +150,8 @@ Le sprint s'est bien passé, bien que globalement plus lent. Nous avons eu quelq
 Rédigé par : Xavier Devis
 
 ## Sprint 4
-<img width="1587" height="598" alt="image" src="https://github.com/user-attachments/assets/fe156b88-a2ce-4756-9304-4d395cf29edc" />
-<img width="1612" height="723" alt="image" src="https://github.com/user-attachments/assets/b2bb7733-4039-4b88-92db-d212c77bed47" />
+<img alt="image" src="https://github.com/user-attachments/assets/fe156b88-a2ce-4756-9304-4d395cf29edc" />
+<img alt="image" src="https://github.com/user-attachments/assets/b2bb7733-4039-4b88-92db-d212c77bed47" />
 
 
 Roles des étudiants : 
@@ -184,8 +184,8 @@ Rédigé par : Yann Vandermeulen
 
 ## Sprint 5
 
-<img width="2184" height="969" alt="image" src="https://github.com/user-attachments/assets/acd204cc-d061-49a0-a567-9b2b04c599c5" />
-<img width="2125" height="790" alt="image" src="https://github.com/user-attachments/assets/39c000d2-7a0e-44e3-96c1-cc6c182908c5" />
+<img alt="image" src="https://github.com/user-attachments/assets/acd204cc-d061-49a0-a567-9b2b04c599c5" />
+<img alt="image" src="https://github.com/user-attachments/assets/39c000d2-7a0e-44e3-96c1-cc6c182908c5" />
 
 Roles des étudiants : 
  - Scrum Master : Quentin Henrard
