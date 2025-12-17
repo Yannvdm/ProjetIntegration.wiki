@@ -8,7 +8,7 @@
 
 Cette section détaille les outils de gestion utilisés pour orchestrer le projet ainsi que les pipelines d'automatisation mis en place pour assurer la qualité du code.
 
-## 🛠 Outils de Gestion de Projet
+## Outils de Gestion de Projet
 
 Pour organiser le travail de l'équipe et suivre la méthodologie Agile, nous avons utilisé les outils suivants :
 
@@ -32,7 +32,7 @@ Pour organiser le travail de l'équipe et suivre la méthodologie Agile, nous av
 
 
 
-## 🚀 Automatisations et CI/CD (DevOps)
+## Automatisations et CI/CD (DevOps)
 
 Nous avons mis en place une rigueur au niveau de la gestion du code via Git pour automatiser la validation et garantir la stabilité.
 
