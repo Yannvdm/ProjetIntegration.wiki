@@ -20,8 +20,7 @@
 | HENRARD Quentin   |      Préhension d'objet                   |        /                                                                                                                |
 | ROBERT Charles    | Communication pico      | https://github.com/Yannvdm/ProjetIntegration/issues/26  |
 | VANDERMEULEN Yann | Algorithme de détection | https://github.com/users/Yannvdm/projects/1/views/1?pane=issue&itemId=131770002&issue=Yannvdm%7CProjetIntegration%7C12 |
-| WILLEMS Julien    |                         |                                                                                                                        |
-
+| WILLEMS Julien    |                         | https://github.com/users/Yannvdm/projects/1/views/1?filterQuery=bouton&pane=issue&itemId=129894798&issue=Yannvdm%7CProjetIntegration%7C1 et https://github.com/users/Yannvdm/projects/1/views/1?filterQuery=son&pane=issue&itemId=138815249                                                                                                                      |
 # US Reconnaissance Visuelle - Yann Vandermeulen
 
 [Lien Vidéo Demo Pratique](https://youtu.be/gK6w9xENYS4?si=wsQN5wyTRqwLE6Eg)
